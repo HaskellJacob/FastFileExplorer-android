@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">FastFileExplorer</string>
+    <string name="admob_app_id">ca-app-pub-1677004177935305~8294764867</string>
+    <string name="admob_ad_unit_id_test">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_ad_unit_id_0">ca-app-pub-1677004177935305/1641016166</string>
+    
+    <string name="view_id_0">0</string>
+    <string name="set_file_name">Enter the file name!</string>
+    <string name="set_folder_name">Enter the folder name!</string>
+    <string name="default_msg">Default</string>
+    <string name="manip_file">Copy/Move</string>
+    <string name="select_mode">Select Mode</string>
+    <string name="image_preview">Thumbnail</string>
+    <string name="delete_files">Delete</string>
+    <string name="create_file">Create File</string>
+    <string name="create_directory">Create Folder</string>
+    <string name="create">Create</string>
+    <string name="rename">Rename</string>
+    <string name="about">About</string>
+    <string name="about_title">Fast File Explorer</string>
+    <string name="about_author_name">Author: Jacob Chan</string>
+    <string name="about_author_website">Website: http://jacobmuscleup.github.io</string>
+    <string name="about_author_mail">Email: jacobtheperson123@hotmail.com</string>
+    <string name="about_author_github">Github: http://github.com/JacobMuscleUp</string>
+
+    <string name="eventDuplicateFile_msgConfirmCopy">Duplicate files are found! Do you still copy them?</string>
+    <string name="eventDuplicateFile_msgConfirmMove">Duplicate files are found! Do you still move them?</string>
+</resources>
